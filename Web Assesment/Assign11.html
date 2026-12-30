@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 11: Accessibility</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 24px;
+            color: #000;
+            background: #fff;
+        }
+
+        .skip-link {
+            display: inline-block;
+            margin-bottom: 6px;
+            font-size: 16px;
+        }
+
+        nav {
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+
+        nav a {
+            margin-right: 6px;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin: 14px 0 20px;
+        }
+
+        .banner-row {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 22px;
+        }
+
+        .banner-row img {
+            width: 280px;
+            height: 36px;
+            border: 1px solid #ccc;
+            font-size: 12px;
+            object-fit: cover;
+        }
+
+        .banner-row button {
+            width: 26px;
+            height: 44px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .search-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 16px;
+        }
+
+        .search-row input {
+            width: 270px;
+            height: 26px;
+            padding: 2px 6px;
+            border: 1px solid #777;
+        }
+
+        :focus-visible {
+            outline: 2px solid #005fcc;
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <nav aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#help">Help</a>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+        <h1>Accessible Page</h1>
+
+        <div class="banner-row" id="announcement-banner">
+            <img src="banner.png" alt="Site announcement banner">
+            <button type="button" aria-label="Close announcement"
+                onclick="document.getElementById('announcement-banner').style.display='none'">X</button>
+        </div>
+
+        <form class="search-row" role="search" onsubmit="event.preventDefault()">
+            <label for="search-input">Search:</label>
+            <input id="search-input" name="q" type="search">
+        </form>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 15: Form: Input Elements, Label and Fieldset</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 24px;
+            color: #000;
+            background: #fff;
+        }
+
+        fieldset {
+            border: 1px solid #999;
+            padding: 16px 20px;
+            max-width: 560px;
+        }
+
+        legend {
+            font-size: 16px;
+            padding: 0 4px;
+        }
+
+        .form-row {
+            margin-bottom: 14px;
+            font-size: 16px;
+        }
+
+        .form-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .field-label {
+            display: inline-block;
+            min-width: 82px;
+            margin-right: 6px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"] {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            padding: 4px 6px;
+            border: 1px solid #777;
+            width: 245px;
+        }
+
+        .option-group {
+            display: inline-block;
+        }
+
+        .option-group label {
+            margin-right: 10px;
+            cursor: pointer;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            vertical-align: middle;
+            margin-right: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <div class="form-row">
+                <label class="field-label" for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-row">
+                <label class="field-label" for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-row">
+                <label class="field-label" for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <div class="form-row">
+                <span class="field-label">Gender:</span>
+                <span class="option-group">
+                    <label><input type="radio" name="gender" value="Male">Male</label>
+                    <label><input type="radio" name="gender" value="Female">Female</label>
+                </span>
+            </div>
+
+            <div class="form-row">
+                <span class="field-label">Hobbies:</span>
+                <span class="option-group">
+                    <label><input type="checkbox" name="hobbies" value="Reading">Reading</label>
+                    <label><input type="checkbox" name="hobbies" value="Coding">Coding</label>
+                </span>
+            </div>
+
+            <div class="form-row">
+                <label class="field-label" for="dob">DOB:</label>
+                <input type="date" id="dob" name="dob">
+            </div>
+        </fieldset>
+    </form>
+</body>
+
+</html>

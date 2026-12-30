@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 18: Mini Project: Accessible Student Admission Page</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 24px;
+            color: #000;
+            background: #fff;
+        }
+
+        .page-shell {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #fff;
+            border: 1px solid #d0d0d0;
+        }
+
+        header {
+            background: #1b227c;
+            color: #fff;
+            padding: 26px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        main {
+            padding: 28px 34px 30px;
+        }
+
+        main h2 {
+            margin: 0 0 18px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 24px;
+            font-size: 15px;
+        }
+
+        caption {
+            caption-side: top;
+            margin-bottom: 8px;
+            font-size: 15px;
+            color: #222;
+        }
+
+        th,
+        td {
+            border: 1px solid #b8b8b8;
+            padding: 7px 10px;
+            text-align: left;
+        }
+
+        thead th {
+            background: #e9ecf9;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        fieldset {
+            border: 1px solid #888;
+            padding: 14px 16px 18px;
+            margin: 0;
+        }
+
+        legend {
+            padding: 0 4px;
+            font-size: 15px;
+        }
+
+        .form-row {
+            margin-bottom: 14px;
+        }
+
+        .form-row label {
+            display: block;
+            font-size: 15px;
+            margin-bottom: 4px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            border: 1px solid #888;
+            padding: 5px 7px;
+            box-sizing: border-box;
+        }
+
+        input[type="text"],
+        input[type="email"] {
+            width: 245px;
+        }
+
+        select {
+            background: #f5f5f5;
+            padding: 5px 8px;
+        }
+
+        textarea {
+            width: 100%;
+            height: 82px;
+            resize: vertical;
+        }
+
+        button[type="submit"] {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            padding: 5px 12px;
+            border: 1px solid #888;
+            border-radius: 3px;
+            background: #f2f2f2;
+            cursor: pointer;
+        }
+
+        button[type="submit"]:hover {
+            background: #e4e4e4;
+        }
+
+        :focus-visible {
+            outline: 2px solid #1b227c;
+            outline-offset: 2px;
+        }
+
+        footer {
+            background: #1b227c;
+            color: #fff;
+            text-align: center;
+            padding: 12px 16px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page-shell">
+        <header>
+            <h1>ABC College Admission 2026</h1>
+        </header>
+
+        <main>
+            <section aria-labelledby="courses-heading">
+                <h2 id="courses-heading">Courses and Fees</h2>
+                <table>
+                    <caption>Available Courses</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Course</th>
+                            <th scope="col">Seats</th>
+                            <th scope="col">Fees</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>B.Tech CSE</td>
+                            <td>120</td>
+                            <td>&#8377;90,000</td>
+                        </tr>
+                        <tr>
+                            <td>BCA</td>
+                            <td>60</td>
+                            <td>&#8377;45,000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Application Form</legend>
+
+                    <div class="form-row">
+                        <label for="student-name">Name:</label>
+                        <input type="text" id="student-name" name="student_name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="student-email">Email:</label>
+                        <input type="email" id="student-email" name="student_email" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="student-course">Course:</label>
+                        <select id="student-course" name="course" required>
+                            <option value="B.Tech CSE" selected>B.Tech CSE</option>
+                            <option value="BCA">BCA</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="student-statement">Statement:</label>
+                        <textarea id="student-statement" name="statement" required></textarea>
+                    </div>
+
+                    <button type="submit">Apply</button>
+                </fieldset>
+            </form>
+        </main>
+
+        <footer>
+            &copy; 2026 ABC College
+        </footer>
+    </div>
+</body>
+
+</html>

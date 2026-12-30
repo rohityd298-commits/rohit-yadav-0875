@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 13: Rowspan and Colspan (Timetable)</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 24px;
+            color: #000;
+            background: #fff;
+        }
+
+        table {
+            border-collapse: collapse;
+            font-size: 16px;
+            text-align: center;
+        }
+
+        caption {
+            caption-side: top;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        th,
+        td {
+            border: 1px solid #666;
+            padding: 8px 12px;
+            vertical-align: middle;
+        }
+
+        thead th {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <table>
+        <caption>Weekly Timetable</caption>
+        <thead>
+            <tr>
+                <th scope="col">Day</th>
+                <th scope="col">9-10</th>
+                <th scope="col">10-11</th>
+                <th scope="col">11-12</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Mon</td>
+                <td>Maths</td>
+                <td>HTML</td>
+                <td rowspan="2">Web Lab</td>
+            </tr>
+            <tr>
+                <td>Tue</td>
+                <td>DBMS</td>
+                <td>OS</td>
+            </tr>
+            <tr>
+                <td>Wed</td>
+                <td colspan="3">Seminar</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>

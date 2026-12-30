@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 14: Nested and Responsive Tables</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 24px;
+            color: #000;
+            background: #fff;
+        }
+
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .outer-table {
+            border-collapse: collapse;
+            font-size: 16px;
+            min-width: 520px;
+        }
+
+        .outer-table>thead>tr>th,
+        .outer-table>tbody>tr>td {
+            border: 1px solid #666;
+            padding: 8px 12px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .nested-table {
+            border-collapse: collapse;
+            width: 100%;
+            font-size: 15px;
+        }
+
+        .nested-table th,
+        .nested-table td {
+            border: 1px solid #777;
+            padding: 6px 10px;
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="table-responsive">
+        <table class="outer-table">
+            <thead>
+                <tr>
+                    <th scope="col">Day</th>
+                    <th scope="col">Lab Batches</th>
+                    <th scope="col">Faculty</th>
+                    <th scope="col">Room</th>
+                    <th scope="col">Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Friday</td>
+                    <td>
+                        <table class="nested-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Batch</th>
+                                    <th scope="col">System</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>A1</td>
+                                    <td>PC 1-20</td>
+                                </tr>
+                                <tr>
+                                    <td>A2</td>
+                                    <td>PC 21-40</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td>Dr. Sharma</td>
+                    <td>Lab 2</td>
+                    <td>2-4 PM</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>
